@@ -42,6 +42,7 @@ Self-promotional submissions are only accepted if they are already established a
 
 ### Helpful Software
 * [3D Print STL Viewer](https://giga.tools/data-tools/3d-print-stl-viewer) - View and inspect STL files in your browser
+* [DESIGN:OS 3D Blender](https://github.com/jangtrinh/design-os-3d-blender) - Free, source-available (PolyForm Shield) MCP server and agent skill for Blender: a coding agent models mechanical parts in millimeters, checks them with a 3D-print gate (manifold, wall thickness) and exports STL
 * [Meshroom](https://github.com/alicevision/meshroom) - Open-source 3D Reconstruction Software, to create 3d models from Pictures
 * [SolidCraft](https://github.com/tangency-labs/solidcraft) - An open-source parametric 3D CAD app for desktop and browser
 * [TinkerCAD](https://www.tinkercad.com/) - A simple-to-use 3D modeling software in your browser
