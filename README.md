@@ -22,6 +22,7 @@ Self-promotional submissions are only accepted if they are already established a
 
 ## Electronics
 ### EDA & CAD Software
+* [Benchwright](https://github.com/ungabungamd-pixel/benchwright) - Turns a one-sentence project description into a buildable design: in-stock parts with prices, printable CAD (STEP/STL), wiring, firmware and a build book, using a local AI model
 * [FreeCAD](https://www.freecadweb.org/) - A FOSS multiplatform 3D parametric modeler
 * [Fritzing](https://fritzing.org/) - A free and open-source initiative to develop amateur or hobby CAD software for the design of electronics hardware
 * [KiCad](https://kicad.org/) - A free and open source cross platform electronics design automation suite
