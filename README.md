@@ -47,6 +47,7 @@ Self-promotional submissions are only accepted if they are already established a
 * [TinkerCAD](https://www.tinkercad.com/) - A simple-to-use 3D modeling software in your browser
 * [OpenSCAD](https://www.openscad.org/) - free and open source software script-only application for creating solid 3D CAD objects
 * [Terrain2STL](http://jthatch.com/Terrain2STL/) - Convert real-world map data to 3D-printable STLs
+* [TrueDraft CAD](https://github.com/truedraftcad/truedraft-cad) - Open-source (AGPL-3.0) browser-native 2D/3D architectural floor plan CAD studio with watertight binary .STL export for 3D-printed architectural scale models
 
 ### Troubleshooting
 * [Matterhackers Troubleshooting Guide](https://www.matterhackers.com/articles/3d-printer-troubleshooting-guide) - A general 3D printing troubleshooting guide
