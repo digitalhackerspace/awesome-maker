@@ -22,7 +22,7 @@ Self-promotional submissions are only accepted if they are already established a
 
 ## Electronics
 ### EDA & CAD Software
-* [FreeCAD](https://www.freecadweb.org/) - A FOSS multiplatform 3D parametric modeler
+* [FreeCAD](https://www.freecad.org/) - A FOSS multiplatform 3D parametric modeler
 * [Fritzing](https://fritzing.org/) - A free and open-source initiative to develop amateur or hobby CAD software for the design of electronics hardware
 * [KiCad](https://kicad.org/) - A free and open source cross platform electronics design automation suite
 
@@ -44,6 +44,7 @@ Self-promotional submissions are only accepted if they are already established a
 * [3D Print STL Viewer](https://giga.tools/data-tools/3d-print-stl-viewer) - View and inspect STL files in your browser
 * [Meshroom](https://github.com/alicevision/meshroom) - Open-source 3D Reconstruction Software, to create 3d models from Pictures
 * [SolidCraft](https://github.com/tangency-labs/solidcraft) - An open-source parametric 3D CAD app for desktop and browser
+* [Stlify STL Viewer](https://stlify.ai/stl-viewer) - Free in-browser viewer for STL, 3MF and OBJ files; the same site also turns a photo or text prompt into a printable STL model (paid)
 * [TinkerCAD](https://www.tinkercad.com/) - A simple-to-use 3D modeling software in your browser
 * [OpenSCAD](https://www.openscad.org/) - free and open source software script-only application for creating solid 3D CAD objects
 * [Terrain2STL](http://jthatch.com/Terrain2STL/) - Convert real-world map data to 3D-printable STLs
