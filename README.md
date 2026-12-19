@@ -25,6 +25,7 @@ Self-promotional submissions are only accepted if they are already established a
 * [FreeCAD](https://www.freecad.org/) - A FOSS multiplatform 3D parametric modeler
 * [Fritzing](https://fritzing.org/) - A free and open-source initiative to develop amateur or hobby CAD software for the design of electronics hardware
 * [KiCad](https://kicad.org/) - A free and open source cross platform electronics design automation suite
+* [SparkLine Studio](https://github.com/FerX/sparkline-studio) - Open-source CAD for designing finger-jointed boxes and laying out parts for laser cutting
 
 ## 3D Printing
 ### Models
