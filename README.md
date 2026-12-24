@@ -13,6 +13,7 @@ Self-promotional submissions are only accepted if they are already established a
 * [Hackspace](https://hackspace.raspberrypi.org/issues) - A free (and official) archive of all Hackspace issues as PDF
 * [Woodwiki](https://www.woodwiki.org/) - Free woodworking education wiki: ~230 guides on hand tools, power tools, joinery, finishing, and wood species. Evidence-driven, no affiliate links, maintained by a Los Angeles cabinet shop.
 * [Wood Record](https://woodrecord.com/) - Free database of 1,785 wood species with sourced Janka hardness, density and strength values, side-by-side comparisons and board-foot calculators
+* [Dovetail Angle Calculator](https://z-ax.com/protractor/dovetail-angle-calculator/) - Free browser calculator that converts dovetail slope ratios (1:5 to 1:8) into degrees for setting a saw, jig or marking gauge, no signup
 
 ## Buying & Selling
 * [Lectronz](https://lectronz.com/) - The marketplace for makers, supporting open-source hardware creators
