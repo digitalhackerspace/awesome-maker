@@ -57,6 +57,7 @@ Self-promotional submissions are only accepted if they are already established a
 ### Controlling Software
 * [GRBLWeb](https://github.com/andrewhodel/grblweb) - A web-interface for CNC milling
 * [CNC.js](https://github.com/cncjs/cncjs) - A web-interface for CNC milling
+* [PhotoToLaser](https://www.phototolaser.com) - Browser-local photo prep tool for diode, CO2, and fiber laser engraving (1-bit Jarvis dithering, 1:1 laser dot loupe, black slate/aluminum auto-invert, and true 16-bit depth maps for LightBurn 3D Slice)
 
 ## YouTube Channels
 * [Andreas Spiess](https://www.youtube.com/channel/UCu7_D0o48KbfhpEohoP7YSQ) - Electronic projects, reviews and tutorials
