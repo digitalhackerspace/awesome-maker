@@ -13,6 +13,7 @@ Self-promotional submissions are only accepted if they are already established a
 * [Hackspace](https://hackspace.raspberrypi.org/issues) - A free (and official) archive of all Hackspace issues as PDF
 * [Woodwiki](https://www.woodwiki.org/) - Free woodworking education wiki: ~230 guides on hand tools, power tools, joinery, finishing, and wood species. Evidence-driven, no affiliate links, maintained by a Los Angeles cabinet shop.
 * [Wood Record](https://woodrecord.com/) - Free database of 1,785 wood species with sourced Janka hardness, density and strength values, side-by-side comparisons and board-foot calculators
+* [MechWiki](https://mechwiki.com/en/calc) - Bilingual reference with 81 engineering calculators, a free online GB/T 4460 planar mechanism degree-of-freedom canvas, and a standard-part and equipment encyclopedia.
 
 ## Buying & Selling
 * [Lectronz](https://lectronz.com/) - The marketplace for makers, supporting open-source hardware creators
