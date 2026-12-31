@@ -24,6 +24,7 @@ Self-promotional submissions are only accepted if they are already established a
 ### EDA & CAD Software
 * [FreeCAD](https://www.freecad.org/) - A FOSS multiplatform 3D parametric modeler
 * [Fritzing](https://fritzing.org/) - A free and open-source initiative to develop amateur or hobby CAD software for the design of electronics hardware
+* [IoT Visualized](https://jsa-masterchief.github.io/iot-visualized/) - Free interactive 3D pinouts for 2,500+ boards and sensors, with a circuit builder that checks your wiring
 * [KiCad](https://kicad.org/) - A free and open source cross platform electronics design automation suite
 
 ## 3D Printing
