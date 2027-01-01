@@ -47,6 +47,7 @@ Self-promotional submissions are only accepted if they are already established a
 * [TinkerCAD](https://www.tinkercad.com/) - A simple-to-use 3D modeling software in your browser
 * [OpenSCAD](https://www.openscad.org/) - free and open source software script-only application for creating solid 3D CAD objects
 * [Terrain2STL](http://jthatch.com/Terrain2STL/) - Convert real-world map data to 3D-printable STLs
+* [BotsTest AI Lab](https://ai.botstest.com/) - Free, no-signup browser 3D robotics simulator and client-side URDF/MJCF/SDF/USDA/GLB model inspector powered by WebAssembly physics (MuJoCo & Rapier3D)
 
 ### Troubleshooting
 * [Matterhackers Troubleshooting Guide](https://www.matterhackers.com/articles/3d-printer-troubleshooting-guide) - A general 3D printing troubleshooting guide
