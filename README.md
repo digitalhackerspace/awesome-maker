@@ -7,6 +7,7 @@ Self-promotional submissions are only accepted if they are already established a
 * [Instructables](https://www.instructables.com/) - Many tutorials on nearly every topic
 * [hackster](https://www.hackster.io/projects) - A community-driven project directory
 * [hackaday](https://hackaday.io/lists) - A community-driven project directory
+- [Feedvote](https://feedvote.app) - Customer feedback boards, public roadmaps, and changelogs with 2-way GitHub, Linear, and Jira sync.
 
 ## Knowledge
 * [MagPI](https://magazine.raspberrypi.com/issues) - The official archive of all MagPI issues as PDF (click on issue and then "free PDF download")
